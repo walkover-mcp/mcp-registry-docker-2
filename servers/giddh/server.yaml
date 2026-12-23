@@ -1,0 +1,21 @@
+name: giddh
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - accounting
+    - remote
+about:
+  title: Giddh
+  description: Giddh is a cloud-based accounting and financial management platform that helps businesses manage invoicing, GST compliance, inventory, banking, expenses, and financial reporting from one place.
+  icon: https://storage.googleapis.com/stuff.thingsofbrand.com/giddh.com/images/imgf_giddh-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.giddh.com/mcp
+oauth:
+  - provider: giddh
+    secret: giddh.personal_access_token
+    env: GIDDH_PERSONAL_ACCESS_TOKEN
